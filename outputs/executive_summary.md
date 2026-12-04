@@ -1,13 +1,13 @@
 # Onboarding Lifecycle Executive Summary
 
-Generated from the master lifecycle dataset with 12677 lifecycle sites and 496 returned sites.
+Generated from the master lifecycle dataset with 12760 lifecycle sites and 500 returned sites.
 
 ## Headline Metrics
 
 - Re-engagement rate: 3.9%
-- Install/conversion rate across filtered lifecycle sites: 68.3%
-- Median days to return: 246.0
-- Returned after 3, 5, or 7 day follow up cadence: 36/12677
+- Install/conversion rate across filtered lifecycle sites: 68.0%
+- Median days to return: 238.5
+- Returned after 3, 5, or 7 day follow up cadence: 36/12760
 
 ## Strongest Cohorts
 
@@ -16,20 +16,20 @@ Generated from the master lifecycle dataset with 12677 lifecycle sites and 496 r
 - Previous Ad Network = Newor Media: 25.0% re-engagement (1/4).
 - Vertical = Pregnancy: 20.0% re-engagement (1/5).
 - Macro Cadence = 7 day follow up: 16.4% re-engagement (10/61).
-- Previous Ad Network = Mediavine: 15.5% re-engagement (309/1997).
-- Onboarding Owner = Antoinette Smith: 15.4% re-engagement (115/748).
-- Previous Ad Network = Playwire: 13.3% re-engagement (2/15).
+- Previous Ad Network = Mediavine: 15.4% re-engagement (308/2005).
+- Onboarding Owner = Antoinette Smith: 15.0% re-engagement (115/768).
+- Onboarding Owner = Whitney Harrist: 12.8% re-engagement (97/759).
 
 ## Creator Growth
 
-- Assisted: 10.9% re-engagement across 644 creators.
-- Not Assisted: 3.5% re-engagement across 12033 creators.
+- Assisted: 10.6% re-engagement across 652 creators.
+- Not Assisted: 3.6% re-engagement across 12108 creators.
 
 ## Rise Creators
 
-- All Rise: 3.4% re-engagement and 60.0% install rate.
+- All Rise: 3.6% re-engagement and 60.3% install rate.
 - Onboarding Call Offered: 0.0% re-engagement and 0.0% install rate.
-- No Onboarding Call Offered: 3.4% re-engagement and 60.0% install rate.
+- No Onboarding Call Offered: 3.6% re-engagement and 60.3% install rate.
 - Salesloft Meeting Detected: 0.0% re-engagement and 0.0% install rate.
 - Slack Intervention Detected: 0.0% re-engagement and 0.0% install rate.
 

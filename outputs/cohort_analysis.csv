@@ -1,123 +1,124 @@
 cohort_type,cohort_value,total_sites,total_dropped,reengaged_count,reengagement_rate,installed_count,install_rate,converted_count,conversion_rate,median_days_to_return
-Vertical,Arts & Creativity,220,220,2,0.0091,145,0.6591,145,0.6591,71.0
-Vertical,Auto,450,450,9,0.02,225,0.5,225,0.5,257.0
-Vertical,Baby,62,62,1,0.0161,16,0.2581,16,0.2581,31.0
-Vertical,Beauty,156,156,1,0.0064,66,0.4231,66,0.4231,65.0
-Vertical,Business,116,116,4,0.0345,68,0.5862,68,0.5862,460.5
-Vertical,Careers,31,31,2,0.0645,20,0.6452,20,0.6452,449.0
-Vertical,Clean Eating,97,97,0,0.0,27,0.2784,27,0.2784,
-Vertical,Crafts,705,705,19,0.027,435,0.617,435,0.617,68.0
+Vertical,Arts & Creativity,220,220,2,0.0091,146,0.6636,146,0.6636,71.0
+Vertical,Auto,452,452,13,0.0288,226,0.5,226,0.5,132.0
+Vertical,Baby,62,62,1,0.0161,14,0.2258,14,0.2258,31.0
+Vertical,Beauty,157,157,1,0.0064,64,0.4076,64,0.4076,65.0
+Vertical,Business,117,117,4,0.0342,67,0.5726,67,0.5726,460.5
+Vertical,Careers,32,32,2,0.0625,22,0.6875,22,0.6875,449.0
+Vertical,Clean Eating,97,97,0,0.0,28,0.2887,28,0.2887,
+Vertical,Crafts,711,711,19,0.0267,439,0.6174,439,0.6174,68.0
 Vertical,Deals,82,82,2,0.0244,42,0.5122,42,0.5122,533.0
-Vertical,Education,196,196,6,0.0306,147,0.75,147,0.75,131.5
-Vertical,Entertainment,450,450,19,0.0422,242,0.5378,242,0.5378,95.0
-Vertical,Family and Parenting,548,548,12,0.0219,375,0.6843,375,0.6843,111.0
-Vertical,Fitness,120,120,3,0.025,65,0.5417,65,0.5417,285.0
-Vertical,Food,3499,3499,270,0.0772,2887,0.8251,2887,0.8251,343.5
-Vertical,Gaming,520,520,18,0.0346,351,0.675,351,0.675,146.0
-Vertical,Gardening,163,163,3,0.0184,105,0.6442,105,0.6442,106.0
+Vertical,Education,204,204,6,0.0294,154,0.7549,154,0.7549,131.5
+Vertical,Entertainment,461,461,19,0.0412,249,0.5401,249,0.5401,95.0
+Vertical,Family and Parenting,548,548,11,0.0201,374,0.6825,374,0.6825,104.0
+Vertical,Fitness,121,121,3,0.0248,65,0.5372,65,0.5372,285.0
+Vertical,Food,3520,3520,271,0.077,2898,0.8233,2898,0.8233,343.0
+Vertical,Gaming,525,525,18,0.0343,354,0.6743,354,0.6743,146.0
+Vertical,Gardening,163,163,3,0.0184,104,0.638,104,0.638,106.0
 Vertical,Green Living,41,41,0,0.0,28,0.6829,28,0.6829,
 Vertical,Health and Wellness,238,238,2,0.0084,137,0.5756,137,0.5756,415.0
-Vertical,History & Culture,104,104,2,0.0192,74,0.7115,74,0.7115,320.0
-Vertical,Hobbies & Interests,179,179,2,0.0112,134,0.7486,134,0.7486,301.0
-Vertical,Home Decor and Design,598,598,9,0.0151,426,0.7124,426,0.7124,505.0
+Vertical,History & Culture,105,105,2,0.019,74,0.7048,74,0.7048,320.0
+Vertical,Hobbies & Interests,182,182,2,0.011,133,0.7308,133,0.7308,301.0
+Vertical,Home Decor and Design,599,599,9,0.015,426,0.7112,426,0.7112,505.0
 Vertical,"Law, Gov't & Politics",17,17,0,0.0,10,0.5882,10,0.5882,
-Vertical,Lifestyle,398,398,7,0.0176,259,0.6508,259,0.6508,532.0
-Vertical,Mens Style and Grooming,68,68,2,0.0294,42,0.6176,42,0.6176,439.0
+Vertical,Lifestyle,399,399,8,0.0201,261,0.6541,261,0.6541,472.5
+Vertical,Mens Style and Grooming,68,68,2,0.0294,41,0.6029,41,0.6029,439.0
 Vertical,Natural Parenting,5,5,0,0.0,3,0.6,3,0.6,
-Vertical,News,178,178,7,0.0393,84,0.4719,84,0.4719,547.0
-Vertical,Other,309,309,8,0.0259,77,0.2492,77,0.2492,371.5
-Vertical,Personal Finance,238,238,5,0.021,138,0.5798,138,0.5798,246.0
-Vertical,Pets,255,255,4,0.0157,161,0.6314,161,0.6314,178.5
+Vertical,News,179,179,7,0.0391,81,0.4525,81,0.4525,547.0
+Vertical,Other,309,309,8,0.0259,75,0.2427,75,0.2427,371.5
+Vertical,Personal Finance,238,238,5,0.021,136,0.5714,136,0.5714,246.0
+Vertical,Pets,255,255,4,0.0157,159,0.6235,159,0.6235,178.5
 Vertical,Pregnancy,5,5,1,0.2,2,0.4,2,0.4,498.0
-Vertical,Professional Finance,64,64,3,0.0469,32,0.5,32,0.5,69.0
+Vertical,Professional Finance,65,65,3,0.0462,26,0.4,26,0.4,69.0
 Vertical,Real Estate,10,10,0,0.0,6,0.6,6,0.6,
-Vertical,Religion & Spirituality,39,39,0,0.0,26,0.6667,26,0.6667,
-Vertical,Science,49,49,3,0.0612,37,0.7551,37,0.7551,86.0
+Vertical,Religion & Spirituality,40,40,0,0.0,27,0.675,27,0.675,
+Vertical,Science,50,50,3,0.06,37,0.74,37,0.74,86.0
 Vertical,Shopping,14,14,0,0.0,9,0.6429,9,0.6429,
-Vertical,Sports,451,451,16,0.0355,281,0.6231,281,0.6231,112.5
-Vertical,Tech,445,445,21,0.0472,265,0.5955,265,0.5955,213.0
+Vertical,Sports,460,460,16,0.0348,284,0.6174,284,0.6174,112.5
+Vertical,Tech,451,451,21,0.0466,265,0.5876,265,0.5876,213.0
 Vertical,Toddler,8,8,0,0.0,5,0.625,5,0.625,
-Vertical,Travel,722,722,31,0.0429,511,0.7078,511,0.7078,339.0
-Vertical,Unknown,707,707,0,0.0,628,0.8883,628,0.8883,
+Vertical,Travel,724,724,30,0.0414,511,0.7058,511,0.7058,226.5
+Vertical,Unknown,706,706,0,0.0,627,0.8881,627,0.8881,
 Vertical,Vegetarian,5,5,0,0.0,4,0.8,4,0.8,
 Vertical,Wedding,28,28,0,0.0,15,0.5357,15,0.5357,
 Vertical,Womens Style,87,87,2,0.023,53,0.6092,53,0.6092,440.5
-Service Level,Enterprise,497,497,12,0.0241,256,0.5151,256,0.5151,200.5
-Service Level,Insider,8039,8039,281,0.035,5292,0.6583,5292,0.6583,239.0
-Service Level,Luminary,641,641,34,0.053,583,0.9095,583,0.9095,280.0
-Service Level,Mid Market Enterprise,21,21,2,0.0952,16,0.7619,16,0.7619,93.5
-Service Level,Platinum,1690,1690,80,0.0473,1294,0.7657,1294,0.7657,285.0
-Service Level,Platinum Elite,608,608,44,0.0724,475,0.7812,475,0.7812,235.0
-Service Level,Rise,1180,1180,43,0.0364,746,0.6322,746,0.6322,294.0
+Service Level,Enterprise,497,497,18,0.0362,259,0.5211,259,0.5211,132.0
+Service Level,Insider,8076,8076,280,0.0347,5274,0.653,5274,0.653,242.5
+Service Level,Luminary,645,645,34,0.0527,586,0.9085,586,0.9085,280.0
+Service Level,Mid Market Enterprise,25,25,2,0.08,16,0.64,16,0.64,93.5
+Service Level,Platinum,1698,1698,80,0.0471,1300,0.7656,1300,0.7656,285.0
+Service Level,Platinum Elite,610,610,44,0.0721,477,0.782,477,0.782,235.0
+Service Level,Rise,1208,1208,42,0.0348,768,0.6358,768,0.6358,292.5
 Service Level,Unknown,1,1,0,0.0,1,1.0,1,1.0,
 Previous Ad Network,AdSense,1,1,0,0.0,0,0.0,0,0.0,
 Previous Ad Network,AdVally,39,39,0,0.0,38,0.9744,38,0.9744,
 Previous Ad Network,AdX,15,15,0,0.0,12,0.8,12,0.8,
 Previous Ad Network,Aditude,2,2,0,0.0,1,0.5,1,0.5,
-Previous Ad Network,Adsense,771,771,19,0.0246,564,0.7315,564,0.7315,238.0
+Previous Ad Network,Adsense,786,786,19,0.0242,569,0.7239,569,0.7239,238.0
 Previous Ad Network,"Adsense, Adstyle",1,1,0,0.0,1,1.0,1,1.0,
 Previous Ad Network,BlogHer,3,3,1,0.3333,3,1.0,3,1.0,231.0
 Previous Ad Network,Custom ad placements on the sidebar,1,1,1,1.0,1,1.0,1,1.0,148.0
 Previous Ad Network,EZOIC,1,1,0,0.0,1,1.0,1,1.0,
-Previous Ad Network,Ezoic,361,361,17,0.0471,232,0.6427,232,0.6427,213.0
-Previous Ad Network,Freestar,78,78,9,0.1154,46,0.5897,46,0.5897,237.0
+Previous Ad Network,Ezoic,361,361,16,0.0443,229,0.6343,229,0.6343,213.0
+Previous Ad Network,Freestar,82,82,9,0.1098,47,0.5732,47,0.5732,237.0
 Previous Ad Network,Google AdSense,2,2,0,0.0,2,1.0,2,1.0,
-Previous Ad Network,I manage my own ad setup using one or more ad provider,84,84,8,0.0952,47,0.5595,47,0.5595,257.0
+Previous Ad Network,I manage my own ad setup using one or more ad provider,92,92,8,0.087,47,0.5109,47,0.5109,257.0
 Previous Ad Network,Media.net,2,2,0,0.0,2,1.0,2,1.0,
-Previous Ad Network,Mediavine,1997,1997,309,0.1547,1632,0.8172,1632,0.8172,347.0
-Previous Ad Network,Mediavine - Journey,263,263,4,0.0152,235,0.8935,235,0.8935,91.5
+Previous Ad Network,Mediavine,2005,2005,308,0.1536,1638,0.817,1638,0.817,346.0
+Previous Ad Network,Mediavine - Journey,272,272,4,0.0147,241,0.886,241,0.886,91.5
 Previous Ad Network,Minute Media,1,1,0,0.0,1,1.0,1,1.0,
-Previous Ad Network,Monumetric,77,77,6,0.0779,70,0.9091,70,0.9091,68.5
+Previous Ad Network,Monumetric,78,78,6,0.0769,69,0.8846,69,0.8846,68.5
 Previous Ad Network,NEWORMEDIA,1,1,0,0.0,1,1.0,1,1.0,
 Previous Ad Network,Nerdic,1,1,0,0.0,1,1.0,1,1.0,
-Previous Ad Network,Newor,15,15,1,0.0667,12,0.8,12,0.8,389.0
+Previous Ad Network,Newor,16,16,1,0.0625,12,0.75,12,0.75,389.0
 Previous Ad Network,Newor Media,4,4,1,0.25,4,1.0,4,1.0,61.0
 Previous Ad Network,NeworMedia,1,1,0,0.0,1,1.0,1,1.0,
 Previous Ad Network,Next Millennium,1,1,0,0.0,1,1.0,1,1.0,
 Previous Ad Network,NicheRev.com,1,1,0,0.0,1,1.0,1,1.0,
-Previous Ad Network,Nitropay,6,6,0,0.0,5,0.8333,5,0.8333,
-Previous Ad Network,No Ads Before,1287,1287,46,0.0357,997,0.7747,997,0.7747,83.0
-Previous Ad Network,Other Ad Management Company,276,276,19,0.0688,155,0.5616,155,0.5616,257.0
+Previous Ad Network,Nitropay,7,7,0,0.0,5,0.7143,5,0.7143,
+Previous Ad Network,No Ads Before,1308,1308,46,0.0352,1012,0.7737,1012,0.7737,83.0
+Previous Ad Network,Other Ad Management Company,275,275,19,0.0691,154,0.56,154,0.56,257.0
 Previous Ad Network,PlayWire,1,1,0,0.0,0,0.0,0,0.0,
-Previous Ad Network,Playwire,15,15,2,0.1333,11,0.7333,11,0.7333,128.0
-Previous Ad Network,Publift,7,7,0,0.0,4,0.5714,4,0.5714,
-Previous Ad Network,SHE Media,89,89,4,0.0449,83,0.9326,83,0.9326,170.5
+Previous Ad Network,Playwire,16,16,2,0.125,11,0.6875,11,0.6875,128.0
+Previous Ad Network,Publift,8,8,0,0.0,5,0.625,5,0.625,
+Previous Ad Network,SHE Media,89,89,4,0.0449,82,0.9213,82,0.9213,170.5
 Previous Ad Network,Self Managed Stack,61,61,3,0.0492,37,0.6066,37,0.6066,454.0
 Previous Ad Network,She Knows/She Media,10,10,0,0.0,8,0.8,8,0.8,
 Previous Ad Network,SheKnows,1,1,0,0.0,1,1.0,1,1.0,
 Previous Ad Network,Sortable,4,4,0,0.0,4,1.0,4,1.0,
 Previous Ad Network,Sovrn,1,1,0,0.0,1,1.0,1,1.0,
 Previous Ad Network,"Taboola, Adsense, Instant Articles through Facebook",1,1,0,0.0,1,1.0,1,1.0,
-Previous Ad Network,Unknown,7192,7192,46,0.0064,4446,0.6182,4446,0.6182,103.0
+Previous Ad Network,Unknown,7206,7206,52,0.0072,4436,0.6156,4436,0.6156,103.5
 Previous Ad Network,Venatus,2,2,0,0.0,1,0.5,1,0.5,
 Previous Ad Network,Venatus Media,1,1,0,0.0,0,0.0,0,0.0,
-Creator Growth,Assisted,644,644,70,0.1087,451,0.7003,451,0.7003,221.0
-Creator Growth,Not Assisted,12033,12033,426,0.0354,8212,0.6825,8212,0.6825,254.0
-Macro Cadence,3 and 5 day follow up,45,45,2,0.0444,20,0.4444,20,0.4444,374.0
+Creator Growth,Assisted,652,652,69,0.1058,451,0.6917,451,0.6917,204.0
+Creator Growth,Not Assisted,12108,12108,431,0.0356,8230,0.6797,8230,0.6797,246.0
+Macro Cadence,3 and 5 day follow up,46,46,3,0.0652,25,0.5435,25,0.5435,325.0
 Macro Cadence,3 and 7 day follow up,97,97,4,0.0412,70,0.7216,70,0.7216,83.5
-Macro Cadence,3 day follow up,159,159,17,0.1069,130,0.8176,130,0.8176,383.0
-Macro Cadence,5 day follow up,24,24,3,0.125,11,0.4583,11,0.4583,52.0
-Macro Cadence,7 day follow up,61,61,10,0.1639,36,0.5902,36,0.5902,231.0
-Macro Cadence,None,12291,12291,460,0.0374,8396,0.6831,8396,0.6831,246.0
-Onboarding Owner,Adam Giacopuzzi,81,81,4,0.0494,57,0.7037,57,0.7037,106.5
-Onboarding Owner,Amy Burgess,1056,1056,87,0.0824,702,0.6648,702,0.6648,363.0
-Onboarding Owner,Angelina Ryan,221,221,4,0.0181,170,0.7692,170,0.7692,123.5
-Onboarding Owner,Antoinette Smith,748,748,115,0.1537,551,0.7366,551,0.7366,339.0
-Onboarding Owner,Brad Milligan,233,233,15,0.0644,178,0.7639,178,0.7639,108.0
-Onboarding Owner,Brianna Eaddy,908,908,64,0.0705,659,0.7258,659,0.7258,149.5
+Macro Cadence,3 day follow up,167,167,16,0.0958,136,0.8144,136,0.8144,345.5
+Macro Cadence,5 day follow up,27,27,3,0.1111,13,0.4815,13,0.4815,52.0
+Macro Cadence,7 day follow up,61,61,10,0.1639,35,0.5738,35,0.5738,231.0
+Macro Cadence,None,12362,12362,464,0.0375,8402,0.6797,8402,0.6797,238.5
+Onboarding Owner,Adam Giacopuzzi,81,81,3,0.037,56,0.6914,56,0.6914,95.0
+Onboarding Owner,Amy Burgess,1075,1075,87,0.0809,710,0.6605,710,0.6605,363.0
+Onboarding Owner,Angelina Ryan,221,221,4,0.0181,169,0.7647,169,0.7647,123.5
+Onboarding Owner,Antoinette Smith,768,768,115,0.1497,557,0.7253,557,0.7253,339.0
+Onboarding Owner,Brad Milligan,233,233,15,0.0644,176,0.7554,176,0.7554,108.0
+Onboarding Owner,Brianna Eaddy,908,908,64,0.0705,654,0.7203,654,0.7203,149.5
 Onboarding Owner,Hayley Magouyrk,1,1,0,0.0,1,1.0,1,1.0,
 Onboarding Owner,Jade Carpenter,215,215,7,0.0326,182,0.8465,182,0.8465,347.0
 Onboarding Owner,Kate Fitzpatrick,3,3,0,0.0,2,0.6667,2,0.6667,
 Onboarding Owner,Kimberly Moreau Gonçalves,1,1,0,0.0,0,0.0,0,0.0,
+Onboarding Owner,Lilly Beauchamp,1,1,0,0.0,1,1.0,1,1.0,
 Onboarding Owner,Lindsey Dykes,1,1,0,0.0,1,1.0,1,1.0,
 Onboarding Owner,Linley Mobley,2,2,0,0.0,1,0.5,1,0.5,
 Onboarding Owner,Manish Kumar,1,1,0,0.0,0,0.0,0,0.0,
 Onboarding Owner,Marina Johnson,1,1,0,0.0,1,1.0,1,1.0,
 Onboarding Owner,Marya Chuong,28,28,2,0.0714,20,0.7143,20,0.7143,192.0
-Onboarding Owner,Michelle Stappert,906,906,66,0.0728,703,0.7759,703,0.7759,297.0
+Onboarding Owner,Michelle Stappert,923,923,66,0.0715,717,0.7768,717,0.7768,297.0
 Onboarding Owner,Rina Gray,11,11,0,0.0,0,0.0,0,0.0,
-Onboarding Owner,Salesforce Bot,22,22,0,0.0,12,0.5455,12,0.5455,
+Onboarding Owner,Salesforce Bot,22,22,0,0.0,11,0.5,11,0.5,
 Onboarding Owner,Selcuk Guven,1,1,0,0.0,1,1.0,1,1.0,
 Onboarding Owner,Tyler Tumlin,1,1,0,0.0,1,1.0,1,1.0,
-Onboarding Owner,Unknown,7488,7488,34,0.0045,4850,0.6477,4850,0.6477,65.0
-Onboarding Owner,Whitney Harrist,748,748,98,0.131,571,0.7634,571,0.7634,387.0
+Onboarding Owner,Unknown,7503,7503,40,0.0053,4837,0.6447,4837,0.6447,73.0
+Onboarding Owner,Whitney Harrist,759,759,97,0.1278,583,0.7681,583,0.7681,387.0

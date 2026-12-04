@@ -1,3 +1,3 @@
 cohort_type,cohort_value,total_sites,total_dropped,reengaged_count,reengagement_rate,installed_count,install_rate,converted_count,conversion_rate,median_days_to_return
-Creator Growth,Assisted,644,644,70,0.1087,451,0.7003,451,0.7003,221.0
-Creator Growth,Not Assisted,12033,12033,426,0.0354,8212,0.6825,8212,0.6825,254.0
+Creator Growth,Assisted,652,652,69,0.1058,451,0.6917,451,0.6917,204.0
+Creator Growth,Not Assisted,12108,12108,431,0.0356,8230,0.6797,8230,0.6797,246.0
